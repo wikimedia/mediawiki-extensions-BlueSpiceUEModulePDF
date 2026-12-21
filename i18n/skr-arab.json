@@ -1,0 +1,38 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-uemodulepdf-desc": "MediaWiki کوں صفحے PDF فارمیٹ وچ برآمد کرݨ ݙیندی ہے",
+	"prefs-uemodulepdf": "یونیورسل برآمد پی ڈی ایف ماڈیول",
+	"uemodulepdf": "آفاقی برآمد PDF ماڈیول",
+	"bs-uemodulepdf-pref-suppressns": "PDF وچ ناں تھاں اڳیتر لکاؤ",
+	"bs-uemodulepdf-widgetlink-single-no-attachments-text": "PDF اکیلا صفحہ",
+	"bs-uemodulepdf-widgetlink-single-no-attachments-title": "ایں صفحے کوں PDF وانگوں برآمد کرو۔",
+	"bs-uemodulepdf-overview-title": "Portable Document Format (PDF)",
+	"bs-uemodulepdf-overview-desc": "صفحے (خاص صفحے تے مواد صفحے) PDF وچ برآمد کریندی ہے۔",
+	"bs-uemodulepdf-overview-webservice-state": "پس منظر حالت",
+	"bs-uemodulepdf-overview-webservice-state-ok": "موجود ہے",
+	"bs-uemodulepdf-overview-webservice-state-not-ok": "موجود کائنی",
+	"soap-service-url-not-valid": "PDF بݨاوݨ آلی ویب خدمت دا URL درست کائنی۔ مہربانی کر تے وکی کنفگریشن جانچو۔",
+	"soap-service-url-not-set": "PDF بݨاوݨ آلی ویب خدمت دا URL مقرر کائنی۔ مہربانی کر تے وکی کنفگریشن جانچو۔",
+	"bs-uemodulepdf-overview-webservice-webadmin": "پس منظر ویب انٹرفیس",
+	"action-uemodulepdf-export": "صفحہ PDF وچ برآمد کرو",
+	"right-uemodulepdf-export": "صفحہ پی ڈی ایف وچ برآمد کرو",
+	"bs-uemodulepdf-widgetlink-subpages-text": "PDF صفحہ ذیلی صفحیاں نال",
+	"bs-uemodulepdf-widgetlink-subpages-title": "ایں صفحے تے سارے ذیلی صفحے PDF وانگوں برآمد کرو۔",
+	"action-uemodulepdfsubpages-export": "صفحہ، سارے ذیلی صفحیاں سمیت، PDF وچ برآمد کرو",
+	"right-uemodulepdfsubpages-export": "سارے ذیلی صفحاں سمیت صفحہ پی ڈی ایف وچ برآمد کرو",
+	"bs-uemodulepdf-widgetlink-recursive-text": "PDF صفحہ لنک تھئے صفحیاں نال",
+	"bs-uemodulepdf-widgetlink-recursive-title": "ایں صفحے تے سارے لنک تھئے صفحے PDF وانگوں برآمد کرو۔",
+	"right-uemodulepdfrecursive-export": "سارے جڑے ہوئے صفحاں سمیت صفحہ پی ڈی ایف وچ برآمد کرو",
+	"action-uemodulepdfrecursive-export": "صفحہ، سارے لنک تھئے صفحیاں سمیت، PDF وچ برآمد کرو",
+	"bs-uemodulepdf-pref-suppressns-help": "صفحے دا ناں تھاں PDF عنوان توں چھوڑیا ویندے۔",
+	"bs-uemodulepdf-export-dialog-label-module-name": "PDF صفحہ",
+	"bs-uemodulepdf-export-dialog-label-select-submodule": "حد",
+	"bs-uemodulepdf-export-dialog-label-select-template": "خاکہ",
+	"bs-uemodulepdf-export-dialog-label-submodule-default": "صرف ایہ صفحہ",
+	"bs-uemodulepdf-export-dialog-label-submodule-recursive": "واپسی لنک تھئے شامل کرو",
+	"bs-uemodulepdf-export-dialog-label-submodule-subpages": "ذیلی صفحے شامل کرو"
+}
